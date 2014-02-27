@@ -1,1 +1,1 @@
-Welcome to the Fingerprinter wiki!
+Nothin there, see Pages
