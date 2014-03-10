@@ -2,8 +2,8 @@
 - ExpressionEngine
   - Footer
   - rss (generator tag)
-- Kentico
-  - /CMSHelp/ (title tag)
+- Kentico [ [Hotfixes](http://devnet.kentico.com/download/hotfixes) ]
+  - /CMSHelp/ (main version in title tag)
 - WordPress
  - / (meta tag)
  - /readme.html
