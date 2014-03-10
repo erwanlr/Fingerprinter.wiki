@@ -2,6 +2,8 @@
 - ExpressionEngine
   - Footer
   - rss (generator tag)
+- Kentico
+  - /CMSHelp/ (title tag)
 - WordPress
  - / (meta tag)
  - /readme.html
