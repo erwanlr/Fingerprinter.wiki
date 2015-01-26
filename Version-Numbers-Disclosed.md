@@ -1,6 +1,6 @@
 #### This page is a listing of where version numbers can be found, sorted by application names.
 - Django CMS
-  - When logged as a privileged user (editor, Page Owner etc): <div class="cms_toolbar-item cms_toolbar-item-logo"><a href="/" title="---VERSION---">django CMS</a></div>
+  - When logged as a privileged user (editor, Page Owner etc): ```<div class="cms_toolbar-item cms_toolbar-item-logo"><a href="/" title="---VERSION---">django CMS</a></div>```
 - ExpressionEngine
   - Footer
   - rss (generator tag)
