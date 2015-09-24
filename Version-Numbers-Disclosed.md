@@ -10,7 +10,7 @@
   - /CMSHelp/ (main version in title tag)
 - SharePoint
   - /_vti_pvt/service.cnf (Not verified)
-- Sitecore CMS [ [Advisories(https://kb.sitecore.net/SearchResults#fltr=t3,p2&slider=0,11&pg=1)] | [Latest Version Numbers](https://dev.sitecore.net/en/Downloads/Sitecore_Experience_Platform.aspx) ]
+- Sitecore CMS [ [Advisories](https://kb.sitecore.net/SearchResults#fltr=t3,p2&slider=0,11&pg=1) | [Latest Version Numbers](https://dev.sitecore.net/en/Downloads/Sitecore_Experience_Platform.aspx) ]
   - /sitecore/login
 - WordPress
  - / (meta tag)
