@@ -12,6 +12,7 @@
   - /_vti_pvt/service.cnf (Not verified)
 - Sitecore CMS [ [Security Advisories](https://kb.sitecore.net/SearchResults#fltr=t3,p2&slider=0,11&pg=1) | [Latest Version Numbers](https://dev.sitecore.net/en/Downloads/Sitecore_Experience_Platform.aspx) | [Version numbers & revisions](https://sdn.sitecore.net/Products/Sitecore%20V5/Sitecore%20CMS%207/Update/7_0_rev_130424.aspx) ]
   - /sitecore/login
+  - /sitecore/shell/sitecore.version.xml
 - WordPress
  - / (meta tag)
  - /readme.html
