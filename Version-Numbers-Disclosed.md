@@ -10,6 +10,8 @@
   - /CMSHelp/ (main version in title tag)
 - SharePoint
   - /_vti_pvt/service.cnf (Not verified)
+- Sitecore CMS
+  - /sitecore/login
 - WordPress
  - / (meta tag)
  - /readme.html
